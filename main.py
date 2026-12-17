@@ -2,10 +2,34 @@
 """Entry generator for the Make Fun bounty:
 The Funniest Three-Word Production Outage Alert.
 
-The alert itself is exactly three words. The parenthetical is the
-incident report nobody wanted to read at 3 a.m.: the backlog is not
-stuck, it is staffed -- by jobs from 2024 that have clocked in and
-are now, politely but firmly, asking about overtime pay.
+Why the alert lands: the headline obeys the brief to the letter --
+exactly three words, "Queue Is Haunted" -- and that restraint is
+what makes it funny. A production queue is supposed to be dumb
+plumbing: jobs go in, jobs come out. Calling it haunted reframes
+every stalled retry and mysteriously resurrected task as a
+supernatural event, the diagnosis an on-call engineer reaches for
+at 3 a.m. when the graphs make no sense and the runbook has run
+out of pages.
+
+The parenthetical then pays the joke off instead of explaining
+it flat. The queue is not merely stuck; it is staffed. Jobs from
+2024 -- work everyone assumed had died quietly two years ago --
+have just clocked in, as if reporting for a shift nobody
+scheduled. And they are not here to be processed: they are asking
+about overtime. That one bureaucratic detail turns a spooky
+outage into a labour dispute with the dead, and it implies the
+real horror for whoever is on call: these jobs have been waiting
+so long they believe they are owed back pay, and they are not
+leaving until someone in management -- also, presumably, awake
+at 3 a.m. -- settles up.
+
+So the comedy stacks in three beats inside a single line: a
+three-word alert that sounds like a horror-movie title, a
+timestamp that proves the haunting is ancient, and a mundane
+payroll question that makes the ghosts sound like disgruntled
+employees. No exclamation mark, no pleading for help -- just a
+calm status update from a team that has clearly accepted its
+fate.
 """
 
 import os
